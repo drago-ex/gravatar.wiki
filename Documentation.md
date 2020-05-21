@@ -12,5 +12,9 @@ More about Gravatar [https://cs.gravatar.com/site/implement/images/php/](https:/
 ```php
 $gravatar = $this->gravatar;
 $gravatar->setEmail('someone@somewhere.com');
-$gravatar->getGravatar()
+
+// Resize the avatar.
+// $gravatar->setSize(99);
+
+$this->template->gravatar = $gravatar->getGravatar();
 ```
