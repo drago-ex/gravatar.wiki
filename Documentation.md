@@ -18,3 +18,8 @@ $gravatar->setEmail('someone@somewhere.com');
 
 $this->template->gravatar = $gravatar->getGravatar();
 ```
+
+**Template**
+```html
+<img src="{$gravatar}" alt="">
+```
