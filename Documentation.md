@@ -1,6 +1,6 @@
 **Register extension**
 
-Use the inject class in the presenter or use GravatarTrait.
+Use the inject class in the Presenter or use GravatarTrait.
 ```
 extensions:
 	- Drago\User\DI\GravatarExtension(80, 'mm', 'g')
